@@ -140,7 +140,7 @@ export const MetaTags: React.FC<SEOProps> = ({
       });
 
       // 새로운 JSON-LD 추가
-      structuredData.forEach((data, index) => {
+      structuredData.forEach((data) => {
         const script = document.createElement('script');
         script.type = 'application/ld+json';
         script.setAttribute('data-dynamic', 'true');
